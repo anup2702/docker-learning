@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# npm debug logs
+npm-debug.log
+
+# Environment variables
+.env
+
+# Build output
+dist/
+
+# macOS files
+.DS_Store
+
+# VSCode files
+.vscode/
+
+# Log files
+*.log
